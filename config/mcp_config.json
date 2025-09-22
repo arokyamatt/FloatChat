@@ -1,0 +1,40 @@
+{
+  "server": {
+    "host": "localhost",
+    "port": 8765,
+    "max_connections": 10,
+    "ssl_enabled": false,
+    "ssl_cert_path": "",
+    "ssl_key_path": ""
+  },
+  "tools": {
+    "enabled": [
+      "search_argo_data",
+      "analyze_ocean_data",
+      "generate_visualization",
+      "export_data"
+    ],
+    "rate_limit": 100,
+    "timeout": 30,
+    "cache_enabled": true,
+    "cache_ttl": 300
+  },
+  "resources": {
+    "cache_ttl": 3600,
+    "max_cache_size": 1000,
+    "compression_enabled": true
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/mcp_server.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  },
+  "security": {
+    "api_key_required": false,
+    "allowed_origins": [
+      "*"
+    ],
+    "max_request_size": "10MB"
+  }
+}
